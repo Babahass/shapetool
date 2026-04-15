@@ -1,0 +1,8 @@
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+    <SOAP-ENV:Header/>
+    <SOAP-ENV:Body>
+        <tns:triangleAreaResponse xmlns:tns="http://example.com/shapetool">
+            <tns:area>25.0</tns:area>
+        </tns:triangleAreaResponse>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>

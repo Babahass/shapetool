@@ -1,0 +1,9 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:tns="http://example.com/shapetool">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <tns:squareAreaRequest>
+            <side>5.0</side>
+        </tns:squareAreaRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
